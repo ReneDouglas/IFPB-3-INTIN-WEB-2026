@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/atividade-1/atividade-1.iml" filepath="$PROJECT_DIR$/atividade-1/atividade-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/biblioteca/biblioteca.iml" filepath="$PROJECT_DIR$/biblioteca/biblioteca.iml" />
       <module fileurl="file://$PROJECT_DIR$/intro_poo/intro_poo.iml" filepath="$PROJECT_DIR$/intro_poo/intro_poo.iml" />
       <module fileurl="file://$PROJECT_DIR$/primeiro-programa/primeiro-programa.iml" filepath="$PROJECT_DIR$/primeiro-programa/primeiro-programa.iml" />
     </modules>
