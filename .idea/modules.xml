@@ -6,6 +6,7 @@
       <module fileurl="file://$PROJECT_DIR$/biblioteca/biblioteca.iml" filepath="$PROJECT_DIR$/biblioteca/biblioteca.iml" />
       <module fileurl="file://$PROJECT_DIR$/atividade-1/exemplosHeranca/exemplosHeranca.iml" filepath="$PROJECT_DIR$/atividade-1/exemplosHeranca/exemplosHeranca.iml" />
       <module fileurl="file://$PROJECT_DIR$/intro_poo/intro_poo.iml" filepath="$PROJECT_DIR$/intro_poo/intro_poo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/listas/listas.iml" filepath="$PROJECT_DIR$/listas/listas.iml" />
       <module fileurl="file://$PROJECT_DIR$/primeiro-programa/primeiro-programa.iml" filepath="$PROJECT_DIR$/primeiro-programa/primeiro-programa.iml" />
     </modules>
   </component>
